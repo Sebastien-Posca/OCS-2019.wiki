@@ -12,3 +12,11 @@ Par exemple, certaine personnes agées, ne sont plus capables de discerner les c
 * Une alarme permet de signaler un traitement en attente.
 * Notification à un proche si le traitement n'est pas pris.
 * Notification si le taux d'humidité a altéré un médicament.
+
+### Capteurs :
+* Capteur d'humidité/température 
+* Moteur pas à pas
+* Capteur de présence
+* Plusieurs LEDS
+* Hauts-parleurs
+* Idée supplémentaire : Bracelet vibrant (signalant un traitement en attente) pour les malentendants.
