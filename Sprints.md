@@ -1,3 +1,5 @@
+![](https://github.com/Sebastien-Posca/OCS-2019/blob/master/doc/gantt.png)
+
 ## Sprint 1 : 
 * Compilation d'un noyau minimal pour le raspberry.
 * Mise en place de la liaison avec NodeRed
