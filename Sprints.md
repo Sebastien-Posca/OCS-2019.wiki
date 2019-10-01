@@ -2,3 +2,5 @@
 * Compilation d'un noyau minimal pour le raspberry.
 * Mise en place de la liaison avec NodeRed
 * Liaison  de la raspberry avec l'API google Agenda pour programmer l'allumage d'une led par exemple.
+
+![](doc/gantt.png)
