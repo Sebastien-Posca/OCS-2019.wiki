@@ -22,8 +22,9 @@ Par exemple, certaine personnes agées, ne sont plus capables de discerner les c
 * Idée supplémentaire : Bracelet vibrant (signalant un traitement en attente) pour les malentendants.
 
 
+### Groupe : 
 
-NARE STEVE
-PAUL DUPONT
-POSCA SÉBASTIEN
-SHENYUAN HUANG
+* NARE STEVE
+* PAUL DUPONT
+* POSCA SÉBASTIEN
+* SHENYUAN HUANG
