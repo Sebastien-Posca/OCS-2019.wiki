@@ -20,3 +20,10 @@ Par exemple, certaine personnes agées, ne sont plus capables de discerner les c
 * Plusieurs LEDS
 * Hauts-parleurs
 * Idée supplémentaire : Bracelet vibrant (signalant un traitement en attente) pour les malentendants.
+
+
+
+NARE STEVE
+PAUL DUPONT
+POSCA SÉBASTIEN
+SHENYUAN HUANG
