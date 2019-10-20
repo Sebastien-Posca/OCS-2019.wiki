@@ -6,9 +6,8 @@
 * Spécification du projet : architecture logicielle et matérielle. 
 
 ## Sprint 2 : 
- 
+* Création avec node-red de la liaison avec l'API google-calendar.
+* Modélisation 3D du pilulier.
 
 ## Sprint 3 : 
-* Compilation d'un noyau minimal pour le raspberry.
-* Mise en place de la liaison avec NodeRed
-* Liaison  de la raspberry avec l'API google Agenda pour programmer l'allumage d'une led par exemple.
+* Formalisation de l'api de l'objet connecté et liaison avec l'application du node-red
